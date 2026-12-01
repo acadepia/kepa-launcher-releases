@@ -275,7 +275,34 @@
       ],
       "dataPolicy": "local-only",
       "publishedAt": "2026-11-24T05:26:17.428586+00:00"
+    },
+    {
+      "id": "association-receipts",
+      "name": "협회 연회비·특별회비 영수증",
+      "description": "2026년 회비 납부자료 기반 A4 PDF 영수증 미리보기·수정·이중저장·발급관리",
+      "category": "회비·영수증",
+      "section": "daily",
+      "version": "0.1.6",
+      "entrypoint": "association_receipts.exe",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/815904688",
+      "packageMirrors": [
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-0070e9b5b4b5fefea758/association-receipts_0.1.6_win-x64-d005765d2bca.zip"
+      ],
+      "packageName": "association-receipts_0.1.6_win-x64.zip",
+      "packageSize": 60259870,
+      "sha256": "d005765d2bca7bf0259feeeb9047f48f51f36f4af27fbfd11f60b8a299fb5ce3",
+      "releaseNotes": "협회 회비 영수증 0.1.6 Stable\n\n- 연회비 A4 가로 2부 및 특별회비 A4 세로 1부 출력 수정\n- 실제 입력값 반영, 원본 직인 및 문구 유지\n- 연회비 하단 직인 75% 이하 축소 및 글자·표·가운데 점선 비중첩\n- 가로 PDF 미리보기 전체 페이지 표시\n- Excel/발급 전 수정/이중 저장/이력/중복 방지 회귀 검증\n\n사용자 2026-12-01 승인: 추가 작업목록에서 제외, 현재 버전으로 C-006 해결 및 Stable 배포. 기존 미수행 장기 실무 검증을 새로 PASS로 간주하지 않음.",
+      "mandatory": false,
+      "order": 100,
+      "healthCheckArgs": [
+        "--health-check"
+      ],
+      "versionArgs": [
+        "--version"
+      ],
+      "dataPolicy": "local-only",
+      "publishedAt": "2026-12-01T05:19:01.877179+00:00"
     }
   ],
-  "generatedAt": "2026-12-01T04:01:51.358967+00:00"
+  "generatedAt": "2026-12-01T05:19:01.878181+00:00"
 }
