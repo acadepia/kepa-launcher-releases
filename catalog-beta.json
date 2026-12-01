@@ -229,16 +229,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.39",
+      "version": "2.3.40",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/815398846",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/815649739",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-386a33923efcd82e494e/cp-bulk-upload_2.3.39_beta_win-x64-3ffa9bb0ca8a.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-8f0ac738ad83346a6ab8/cp-bulk-upload_2.3.40_beta_win-x64-52ae34813d80.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.39_beta_win-x64.zip",
-      "packageSize": 46789963,
-      "sha256": "3ffa9bb0ca8a855c6d38d3752871a14b5088184b1a1b29c12940405a1c0b14e4",
-      "releaseNotes": "# 2.3.39 Beta 1 · C-008/C-010 통합\n\n- 개편 UI에서 CAT21 교보·예스·알라딘 전체 분류를 검수용 XLSX에서 검색하고 선택합니다. 대량등록기를 열고 카테고리 셀을 두 번 클릭하세요.\n- 리디 후보 1과 밀리 분류 매핑, 검수 후 제출용 코드 변환을 지원합니다.\n\n기존 XLSX에서 카테고리 셀을 더블클릭해 선택합니다. C-008/C-010 시연 승인 · Windows QA qa-f90fbc2c0728",
+      "packageName": "cp-bulk-upload_2.3.40_beta_win-x64.zip",
+      "packageSize": 46790879,
+      "sha256": "52ae34813d80ed88f93b7dc4119ca37b0b9c4b82e7137513266324f73a3ea04c",
+      "releaseNotes": "# 2.3.40 · C-008/C-010 통합\n\n- 데일리 4사 검수용 Excel을 유통사 검수 탭의 리디북스 오른쪽으로 옮겼습니다. 구독·상시대여 및 밀리 메일링 탭에서는 숨깁니다.\n- Stable에는 개편한 작업 화면과 CAT21 카테고리 검색이 함께 반영됩니다.\n\n# 2.3.39 Beta 1 · C-008/C-010 통합\n\n- 개편 UI에서 CAT21 교보·예스·알라딘 전체 분류를 검수용 XLSX에서 검색하고 선택합니다. 대량등록기를 열고 카테고리 셀을 두 번 클릭하세요.\n- 리디 후보 1과 밀리 분류 매핑, 검수 후 제출용 코드 변환을 지원합니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -248,7 +248,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-01T02:20:35.042980+00:00"
+      "publishedAt": "2026-12-01T03:46:37.165545+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -302,5 +302,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-01T02:20:35.044003+00:00"
+  "generatedAt": "2026-12-01T03:46:37.166546+00:00"
 }
