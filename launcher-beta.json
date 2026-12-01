@@ -6,7 +6,7 @@
   "updaterEntryPoint": "KepaLauncher.Updater.exe",
   "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/816348732",
   "packageMirrors": [
-    "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-6f330096ae67f726ef6b/kepa-launcher_1.2.2_beta_win-x64-209bce3e2d1a.zip"
+    "https://github.com/acadepia/kepa-launcher-releases/releases/download/kepa-launcher-v1.2.2-beta.3/kepa-launcher_1.2.2_beta_win-x64-209bce3e2d1a.zip"
   ],
   "packageName": "kepa-launcher_1.2.2_beta_win-x64-209bce3e2d1a.zip",
   "packageSize": 142847112,
