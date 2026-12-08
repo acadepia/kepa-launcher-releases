@@ -228,16 +228,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.40",
+      "version": "2.3.41",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/815691129",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/848331278",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-fa74415efe35da4affc2/cp-bulk-upload_2.3.40_beta_win-x64-52ae34813d80.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-25f7d651cda0c4f6944f/cp-bulk-upload_2.3.41_beta_win-x64-5aab3c9c5eb9.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.40_beta_win-x64.zip",
-      "packageSize": 46790879,
-      "sha256": "52ae34813d80ed88f93b7dc4119ca37b0b9c4b82e7137513266324f73a3ea04c",
-      "releaseNotes": "실무 확인용 Stable · 2.3.40 Beta와 동일한 검증 패키지입니다.\n\n# 2.3.40 · C-008/C-010 통합\n\n- 데일리 4사 검수용 Excel을 유통사 검수 탭의 리디북스 오른쪽으로 옮겼습니다. 구독·상시대여 및 밀리 메일링 탭에서는 숨깁니다.\n- Stable에는 개편한 작업 화면과 CAT21 카테고리 검색이 함께 반영됩니다.\n\n# 2.3.39 Beta 1 · C-008/C-010 통합\n\n- 개편 UI에서 CAT21 교보·예스·알라딘 전체 분류를 검수용 XLSX에서 검색하고 선택합니다. 대량등록기를 열고 카테고리 셀을 두 번 클릭하세요.\n- 리디 후보 1과 밀리 분류 매핑, 검수 후 제출용 코드 변환을 지원합니다.",
+      "packageName": "cp-bulk-upload_2.3.41_beta_win-x64.zip",
+      "packageSize": 46952228,
+      "sha256": "5aab3c9c5eb93d95aef6f9f2c8eaf4fc4731e1df3cac03ab4bdfd80c9e42b166",
+      "releaseNotes": "유통사 대량등록기 2.3.41\n\n- 알라딘 대여 가능 여부·할인가·기간을 공식 양식에 반영합니다.\n- 예스24 최종 패키지에서 표지를 실제 JPEG로 저장하고 엑셀의 표지 파일명과 일치시킵니다.\n- 리디북스 60열 공식 양식과 AI 항목을 적용합니다.\n\n실무 확인용 Stable. Beta와 같은 패키지입니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -247,7 +247,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-01T04:01:51.358967+00:00"
+      "publishedAt": "2026-12-08T02:17:02.271536+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -304,5 +304,5 @@
       "publishedAt": "2026-12-01T05:19:01.877179+00:00"
     }
   ],
-  "generatedAt": "2026-12-07T07:55:36.931641+00:00"
+  "generatedAt": "2026-12-08T02:17:02.271536+00:00"
 }
