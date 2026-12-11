@@ -149,6 +149,33 @@
       "publishedAt": "2026-09-10T06:26:17.918853+00:00"
     },
     {
+      "id": "subscription-rental-manager",
+      "name": "구독·상시대여 관리",
+      "description": "구독·상시대여 가능 리스트와 크레마 등록양식을 만들고 밀리 미등록 도서 메일을 검수합니다.",
+      "category": "유통사 등록",
+      "section": "daily",
+      "version": "0.1.0",
+      "entrypoint": "subscription_manager.exe",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/862988225",
+      "packageMirrors": [
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/subscription-rental-manager-v0.1.0-beta.1/subscription-rental-manager_0.1.0_beta_win-x64-1f5c45caa383.zip"
+      ],
+      "packageName": "subscription-rental-manager_0.1.0_beta_win-x64-1f5c45caa383.zip",
+      "packageSize": 46819950,
+      "sha256": "1f5c45caa383ad30a85bd7aa4ef9f78f97529bb21af206681ede5c31368028ea",
+      "releaseNotes": "구독·상시대여 가능 리스트와 밀리 메일링을 한 프로그램에서 이용합니다. 자주 사용하는 기능에서 바로 설치할 수 있습니다.",
+      "mandatory": false,
+      "order": 100,
+      "healthCheckArgs": [
+        "--health-check"
+      ],
+      "versionArgs": [
+        "--version"
+      ],
+      "dataPolicy": "local-only",
+      "publishedAt": "2026-12-11T00:26:22.991107+00:00"
+    },
+    {
       "id": "millie-individual-uploader",
       "name": "밀리의서재 개별 등록 자동화",
       "description": "등록 접수 후 지연 로딩·완료 알림 검증 강화 · 상세 URL 원본 Excel 즉시 기록 · KEPA Beta",
@@ -229,16 +256,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.41",
+      "version": "2.3.42",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/848324313",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/862989568",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-960c8e0e11645e6464e9/cp-bulk-upload_2.3.41_beta_win-x64-5aab3c9c5eb9.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.42-beta.1/cp-bulk-upload_2.3.42_beta_win-x64-d986578b0f22.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.41_beta_win-x64.zip",
-      "packageSize": 46952228,
-      "sha256": "5aab3c9c5eb93d95aef6f9f2c8eaf4fc4731e1df3cac03ab4bdfd80c9e42b166",
-      "releaseNotes": "유통사 대량등록기 2.3.41\n\n- 알라딘 대여 가능 여부·할인가·기간을 공식 양식에 반영합니다.\n- 예스24 최종 패키지에서 표지를 실제 JPEG로 저장하고 엑셀의 표지 파일명과 일치시킵니다.\n- 리디북스 60열 공식 양식과 AI 항목을 적용합니다.",
+      "packageName": "cp-bulk-upload_2.3.42_beta_win-x64-d986578b0f22.zip",
+      "packageSize": 46957933,
+      "sha256": "d986578b0f225e3221e062240c0aecedb0d577477c73ba5baace3f4d93e1f579",
+      "releaseNotes": "구독·상시대여 관리 설치 후 대량등록기에서 독립 프로그램을 열 수 있습니다. 설치 전에는 기존 탭을 이용합니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -248,7 +275,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-08T02:14:56.004165+00:00"
+      "publishedAt": "2026-12-11T00:26:55.491068+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -302,5 +329,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-08T02:14:56.004165+00:00"
+  "generatedAt": "2026-12-11T00:26:55.491068+00:00"
 }
