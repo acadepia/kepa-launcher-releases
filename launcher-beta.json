@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "entryPoint": "KepaLauncher.exe",
   "updaterEntryPoint": "KepaLauncher.Updater.exe",
-  "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/862958208",
+  "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/863119390",
   "packageMirrors": [
-    "https://github.com/acadepia/kepa-launcher-releases/releases/download/kepa-launcher-v1.2.3-beta.1/kepa-launcher_1.2.3_beta_win-x64-44f5b487f53a.zip"
+    "https://github.com/acadepia/kepa-launcher-releases/releases/download/kepa-launcher-v1.2.4-beta.1/kepa-launcher_1.2.4_beta_win-x64-a06c00230a44.zip"
   ],
-  "packageName": "kepa-launcher_1.2.3_beta_win-x64-44f5b487f53a.zip",
-  "packageSize": 142855994,
-  "sha256": "44f5b487f53aa449263d71d3eba6a939100d60d1a089a041504a0c80cca53eff",
-  "releaseNotes": "PC별 관리자·실무자 로그인과 개인 즐겨찾기를 추가했습니다. 기존 Google 업무 인증을 유지합니다.",
+  "packageName": "kepa-launcher_1.2.4_beta_win-x64-a06c00230a44.zip",
+  "packageSize": 142857370,
+  "sha256": "a06c00230a44abb384408bbe0bee9e3a7363cfb1e95efc67c4fa5cefd2a3c0ee",
+  "releaseNotes": "최초 관리자 등록 권한을 입력 전에 안내합니다. 계정 비밀번호를 4자부터 설정하고, 아이디 저장과 자동 로그인을 선택할 수 있습니다.",
   "mandatory": false,
-  "publishedAt": "2026-12-11T00:18:58.444456+00:00"
+  "publishedAt": "2026-12-11T01:11:14.124676+00:00"
 }
