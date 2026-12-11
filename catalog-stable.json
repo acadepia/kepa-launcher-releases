@@ -255,16 +255,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.41",
+      "version": "2.3.43",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/848331278",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/863268937",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-25f7d651cda0c4f6944f/cp-bulk-upload_2.3.41_beta_win-x64-5aab3c9c5eb9.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.43/cp-bulk-upload_2.3.43_win-x64-5cd8162cfbd6.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.41_beta_win-x64.zip",
-      "packageSize": 46952228,
-      "sha256": "5aab3c9c5eb93d95aef6f9f2c8eaf4fc4731e1df3cac03ab4bdfd80c9e42b166",
-      "releaseNotes": "유통사 대량등록기 2.3.41\n\n- 알라딘 대여 가능 여부·할인가·기간을 공식 양식에 반영합니다.\n- 예스24 최종 패키지에서 표지를 실제 JPEG로 저장하고 엑셀의 표지 파일명과 일치시킵니다.\n- 리디북스 60열 공식 양식과 AI 항목을 적용합니다.\n\n실무 확인용 Stable. Beta와 같은 패키지입니다.",
+      "packageName": "cp-bulk-upload_2.3.43_win-x64-5cd8162cfbd6.zip",
+      "packageSize": 46953863,
+      "sha256": "5cd8162cfbd63be9dfffad43cf5d1f4ab9aface5fafc7aa997ef6ff1d45a38e2",
+      "releaseNotes": "작업 준비 버튼을 한 줄로 정리하고 파일목록 갱신과 파일·보류 점검을 등록 전 점검으로 통합했습니다. 실무 확인용 Stable. 전체 업무 감사 진행 중.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -274,7 +274,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-08T02:17:02.271536+00:00"
+      "publishedAt": "2026-12-11T02:03:56.980201+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -331,5 +331,5 @@
       "publishedAt": "2026-12-01T05:19:01.877179+00:00"
     }
   ],
-  "generatedAt": "2026-12-11T02:02:58.875953+00:00"
+  "generatedAt": "2026-12-11T02:03:56.980201+00:00"
 }
