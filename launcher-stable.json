@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "1.2.2",
+  "version": "1.2.4",
   "entryPoint": "KepaLauncher.exe",
   "updaterEntryPoint": "KepaLauncher.Updater.exe",
-  "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/816445465",
+  "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/863250555",
   "packageMirrors": [
-    "https://github.com/acadepia/kepa-launcher-releases/releases/download/kepa-launcher-v1.2.2/KEPA_Launcher_1.2.2_Stable-f36701f88706.zip"
+    "https://github.com/acadepia/kepa-launcher-releases/releases/download/kepa-launcher-v1.2.4/KEPA_Launcher_1.2.4_Stable-0e1ae070bd79.zip"
   ],
-  "packageName": "KEPA_Launcher_1.2.2_Stable-f36701f88706.zip",
-  "packageSize": 142847119,
-  "sha256": "f36701f88706a62796b1a4c82396f34b314de4ef77a1895f405a3463bccf911d",
-  "releaseNotes": "업무 목록과 화면을 개편했습니다. Google Sheets 읽기 4개 프로그램과 읽기·쓰기 2개 프로그램이 그룹별로 인증을 공유합니다. 기존 설치에서는 런처의 업데이트 확인을 이용하세요.",
+  "packageName": "KEPA_Launcher_1.2.4_Stable-0e1ae070bd79.zip",
+  "packageSize": 142857380,
+  "sha256": "0e1ae070bd79dcd618cc350ab9c0b223af459864d4584c405b4494120ee50581",
+  "releaseNotes": "PC별 실무자 로그인·개인 즐겨찾기, 첫 관리자 등록 권한 안내, 비밀번호 4자 이상, 아이디 저장 및 자동 로그인을 제공합니다.",
   "mandatory": false,
-  "publishedAt": "2026-12-01T08:21:19.354500+00:00"
+  "publishedAt": "2026-12-11T01:58:48.996278+00:00"
 }
