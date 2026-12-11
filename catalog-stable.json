@@ -149,6 +149,33 @@
       "publishedAt": "2026-09-10T07:03:00.994749+00:00"
     },
     {
+      "id": "subscription-rental-manager",
+      "name": "구독·상시대여 관리",
+      "description": "구독·상시대여 가능 리스트와 크레마 등록양식을 만들고 밀리 미등록 도서 메일을 검수합니다.",
+      "category": "유통사 등록",
+      "section": "daily",
+      "version": "0.1.1",
+      "entrypoint": "subscription_manager.exe",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/863266030",
+      "packageMirrors": [
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/subscription-rental-manager-v0.1.1/subscription-rental-manager_0.1.1_win-x64-56cf56896738.zip"
+      ],
+      "packageName": "subscription-rental-manager_0.1.1_win-x64-56cf56896738.zip",
+      "packageSize": 46821572,
+      "sha256": "56cf56896738c317a6e4683fd0e2df1042135873698d3c0ccc30159020f43693",
+      "releaseNotes": "CMS 재료 Excel과 결과 저장 폴더의 드래그앤드롭 입력 영역 및 잘못된 입력 안내를 추가했습니다.",
+      "mandatory": false,
+      "order": 100,
+      "healthCheckArgs": [
+        "--health-check"
+      ],
+      "versionArgs": [
+        "--version"
+      ],
+      "dataPolicy": "local-only",
+      "publishedAt": "2026-12-11T02:02:58.875953+00:00"
+    },
+    {
       "id": "millie-individual-uploader",
       "name": "밀리의서재 개별 등록 자동화",
       "description": "등록 접수 후 지연 로딩·완료 알림 검증 강화 · 상세 URL 원본 Excel 즉시 기록 · KEPA Beta",
@@ -304,5 +331,5 @@
       "publishedAt": "2026-12-01T05:19:01.877179+00:00"
     }
   ],
-  "generatedAt": "2026-12-08T02:17:02.271536+00:00"
+  "generatedAt": "2026-12-11T02:02:58.875953+00:00"
 }
