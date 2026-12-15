@@ -57,13 +57,13 @@
       "section": "main",
       "version": "1.6.11",
       "entrypoint": "distribution_checker.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/883049361",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/883107737",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/distribution-checker-v1.6.11-beta.1/distribution-checker_1.6.11_beta1_win-x64-23c5a205b7e5.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/distribution-checker-v1.6.11-beta.2/distribution-checker_1.6.11_beta_win-x64-52a478390862.zip"
       ],
-      "packageName": "distribution-checker_1.6.11_beta1_win-x64-23c5a205b7e5.zip",
-      "packageSize": 40129034,
-      "sha256": "23c5a205b7e55c4b966848f3400f11071e25854a4d25e3ea7f00de6984aafc00",
+      "packageName": "distribution-checker_1.6.11_beta_win-x64-52a478390862.zip",
+      "packageSize": 40128474,
+      "sha256": "52a478390862c507fd0deeccf6574928b80c8b375e59f829c4ac10130215d330",
       "releaseNotes": "목록 유통검수(조회 전용)와 날짜 직접 입력·달력, 담당자 선택 표시를 추가하고 예스24 소장·대여 동일 코드의 판매 판정을 수정했습니다.",
       "mandatory": false,
       "order": 30,
@@ -74,7 +74,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-15T03:21:15.833177+00:00"
+      "publishedAt": "2026-12-15T03:38:58.308574+00:00"
     },
     {
       "id": "nlk_deposit_kepa",
@@ -329,5 +329,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-15T03:21:15.833177+00:00"
+  "generatedAt": "2026-12-15T03:38:58.308574+00:00"
 }
