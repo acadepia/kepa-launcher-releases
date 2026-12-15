@@ -280,19 +280,19 @@
     {
       "id": "vendor-maintenance",
       "name": "유통사 수정·판매중지",
-      "description": "예스 등록현황 판매 판정과 상품명·식별자 조회 개선",
+      "description": "밀리 판매중지 ISBN · 대량 시트 반영 및 복구 · Daum 보낸메일함",
       "category": "유통사 등록",
       "section": "main",
-      "version": "0.1.24",
+      "version": "0.1.26",
       "entrypoint": "vendor_maintenance.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/785421624",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/883639778",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-c795e3d1d38449d13370/vendor-maintenance_0.1.24_beta_win-x64-ce5725c66bb5.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/vendor-maintenance-v0.1.26-beta.1/vendor-maintenance_0.1.26_beta1_win-x64-78748329a169.zip"
       ],
-      "packageName": "vendor-maintenance_0.1.24_beta_win-x64.zip",
-      "packageSize": 38219634,
-      "sha256": "ce5725c66bb534701cef9aff5661f674b247b9bc2cbc352ce1a5e55c66706109",
-      "releaseNotes": "# 유통사 수정·판매중지 0.1.24 Beta 2\n\n소스 태그: `vendor-maintenance-v0.1.24-beta.2`\n\n- 예스 등록현황의 승인상태와 유통상태를 공통 모듈로 판정합니다.\n- 판매중인 행의 코드만 사용하고 중복 코드 충돌은 검수 대상으로 둡니다.\n- 예스24의 상품명과 ISSN 열을 조회하며 오디오북은 기존 방식으로 처리합니다.\n- 기존 사용자 서명은 유지하며 신규 설치용 기본 서명에서 개인 연락처를 제외합니다.\n- Google Sheets 설명은 유지하고 사용하지 않는 App Engine API 설명만 배포 파일에서 제외합니다.\n- 실제 사용자 PC와 업무 시트 전체 동작은 추가 확인이 필요합니다.",
+      "packageName": "vendor-maintenance_0.1.26_beta1_win-x64-78748329a169.zip",
+      "packageSize": 39141041,
+      "sha256": "78748329a169d9dcc043ef016e8e38f3dae3baad9e253b8894e87725fbb6b198",
+      "releaseNotes": "밀리의서재 판매중지를 전자책ISBN 본문 표로 요청합니다. Google 시트 대량 반영과 중단 후 이어서 처리, 발송한 유통사 메일의 Daum 보낸메일함 저장을 지원합니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -302,7 +302,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-11-24T02:42:11.181370+00:00"
+      "publishedAt": "2026-12-15T06:19:01.095280+00:00"
     },
     {
       "id": "association-receipts",
@@ -329,5 +329,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-15T03:38:58.308574+00:00"
+  "generatedAt": "2026-12-15T06:19:01.095280+00:00"
 }
