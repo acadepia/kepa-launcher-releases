@@ -52,19 +52,19 @@
     {
       "id": "distribution-checker",
       "name": "도서 유통 확인",
-      "description": "교보·예스24·알라딘·리디 유통 검수와 Daum 안내메일 발송을 지원합니다. 리디북스는 CSV 여러 개뿐 아니라 다운로드 ZIP을 그대로 선택해 내부 CSV들을 병합할 수 있습니다.",
+      "description": "교보·예스24·알라딘·리디 유통 검수와 완료 안내메일을 지원합니다. 밀리의서재와 CMS는 등록현황 자료로 추가하거나 교체할 수 있습니다.",
       "category": "유통 검수",
       "section": "main",
-      "version": "1.6.9",
+      "version": "1.6.10",
       "entrypoint": "distribution_checker.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/844484224",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/882730417",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-5aba63249b39e0f3bb55/distribution-checker_1.6.9_beta_win-x64-528f4920d9eb.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/distribution-checker-v1.6.10-beta.2/distribution-checker_1.6.10_beta2_win-x64-0e35576e6cad.zip"
       ],
-      "packageName": "distribution-checker_1.6.9_beta_win-x64.zip",
-      "packageSize": 40091041,
-      "sha256": "528f4920d9eb893071869d8a2ce732541d69af2aff36b166b22a556b21bed838",
-      "releaseNotes": "# 1.6.9 · 유통사 서지 헤더명 매핑 및 오류 안내\n\n- 교보·예스24·알라딘·리디 서지 추가와 전체 교체에서 헤더명으로 값을 연결하고 등록현황 열 순서를 유지합니다.\n- 필수 열 누락, 중복 또는 상충하는 열, 파일 형식 및 재조회 오류에 원인과 확인 방법을 표시합니다.\n\nWindows 배포본 실제 GUI·격리 Sheets 재조회와 동일 자료 재입력 검증 완료.",
+      "packageName": "distribution-checker_1.6.10_beta2_win-x64-0e35576e6cad.zip",
+      "packageSize": 40111205,
+      "sha256": "0e35576e6cad1a3c512f2d985645f692dd0975c1af72450783230aeb475b97de",
+      "releaseNotes": "서지 준비의 네 실행 버튼과 유통 완료 안내를 두 단계 화면으로 정리했습니다. 공통 드래그앤드롭과 여섯 자료원 상태, 밀리·CMS 등록현황 추가 및 전체 교체를 지원합니다.",
       "mandatory": false,
       "order": 30,
       "healthCheckArgs": [
@@ -74,7 +74,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-07T07:53:58.411305+00:00"
+      "publishedAt": "2026-12-15T01:47:10.031024+00:00"
     },
     {
       "id": "nlk_deposit_kepa",
@@ -329,5 +329,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-11T06:54:40.598724+00:00"
+  "generatedAt": "2026-12-15T01:47:10.031024+00:00"
 }
