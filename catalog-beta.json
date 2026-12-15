@@ -283,16 +283,16 @@
       "description": "밀리 판매중지 ISBN · 대량 시트 반영 및 복구 · Daum 보낸메일함",
       "category": "유통사 등록",
       "section": "main",
-      "version": "0.1.26",
+      "version": "0.1.27",
       "entrypoint": "vendor_maintenance.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/883639778",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/883841666",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/vendor-maintenance-v0.1.26-beta.1/vendor-maintenance_0.1.26_beta1_win-x64-78748329a169.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/vendor-maintenance-v0.1.27-beta.1/vendor-maintenance_0.1.27_beta1_win-x64-17b8de05a70b.zip"
       ],
-      "packageName": "vendor-maintenance_0.1.26_beta1_win-x64-78748329a169.zip",
-      "packageSize": 39141041,
-      "sha256": "78748329a169d9dcc043ef016e8e38f3dae3baad9e253b8894e87725fbb6b198",
-      "releaseNotes": "밀리의서재 판매중지를 전자책ISBN 본문 표로 요청합니다. Google 시트 대량 반영과 중단 후 이어서 처리, 발송한 유통사 메일의 Daum 보낸메일함 저장을 지원합니다.",
+      "packageName": "vendor-maintenance_0.1.27_beta1_win-x64-17b8de05a70b.zip",
+      "packageSize": 39154216,
+      "sha256": "17b8de05a70b9ac8f6b4fc7fabfc483324978b799a5fc66142680d3db9448bb2",
+      "releaseNotes": "출판사 수정요청에서 제목이 같은 비고 열을 구분합니다. 발송 전 필수 열과 대상 행을 검사하고, 원인·결과·해결법과 미완료 작업 재개 방법을 안내합니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -302,7 +302,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-15T06:19:01.095280+00:00"
+      "publishedAt": "2026-12-15T07:16:59.979686+00:00"
     },
     {
       "id": "association-receipts",
@@ -329,5 +329,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-15T06:19:01.095280+00:00"
+  "generatedAt": "2026-12-15T07:16:59.979686+00:00"
 }
