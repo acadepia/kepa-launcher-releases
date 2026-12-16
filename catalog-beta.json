@@ -55,16 +55,16 @@
       "description": "교보·예스24·알라딘·리디 유통 검수와 완료 안내메일을 지원합니다. 밀리의서재와 CMS는 등록현황 자료로 추가하거나 교체할 수 있습니다.",
       "category": "유통 검수",
       "section": "main",
-      "version": "1.6.11",
+      "version": "1.6.12",
       "entrypoint": "distribution_checker.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/883107737",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/888210924",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/distribution-checker-v1.6.11-beta.2/distribution-checker_1.6.11_beta_win-x64-52a478390862.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/distribution-checker-v1.6.12-beta.1/distribution-checker_1.6.12_beta_win-x64-20beee8a035b.zip"
       ],
-      "packageName": "distribution-checker_1.6.11_beta_win-x64-52a478390862.zip",
-      "packageSize": 40128474,
-      "sha256": "52a478390862c507fd0deeccf6574928b80c8b375e59f829c4ac10130215d330",
-      "releaseNotes": "목록 유통검수(조회 전용)와 날짜 직접 입력·달력, 담당자 선택 표시를 추가하고 예스24 소장·대여 동일 코드의 판매 판정을 수정했습니다.",
+      "packageName": "distribution-checker_1.6.12_beta_win-x64-20beee8a035b.zip",
+      "packageSize": 40364582,
+      "sha256": "20beee8a035b7c8eda538c5eaccf985478168001d9c711396cb13cbe87083b21",
+      "releaseNotes": "CMS 전체 서지 교체에서 상품코드로 변경 범위를 줄였습니다. 응답이 끊기면 원본·백업과 시트를 대조하고 이미 완료된 자료원을 건너뛰어 미완료 작업만 재개합니다.",
       "mandatory": false,
       "order": 30,
       "healthCheckArgs": [
@@ -74,7 +74,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-15T03:38:58.308574+00:00"
+      "publishedAt": "2026-12-16T02:15:12.260812+00:00"
     },
     {
       "id": "nlk_deposit_kepa",
@@ -329,5 +329,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-15T07:16:59.979686+00:00"
+  "generatedAt": "2026-12-16T02:15:12.260812+00:00"
 }
