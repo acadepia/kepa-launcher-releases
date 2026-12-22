@@ -130,16 +130,16 @@
       "description": "CMS 정산자료로 연간 조합 매출과 출판사·브랜드별 증감을 분석합니다.",
       "category": "매출 분석",
       "section": "main",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "entrypoint": "KEPA_SalesAnalysis.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/919753729",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/920241793",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/sales-analysis-v0.2.0/sales-analysis_0.2.0_win-x64-38e1902c608c.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/sales-analysis-v0.2.1/sales-analysis_0.2.1_win-x64-fa465939efaa.zip"
       ],
-      "packageName": "sales-analysis_0.2.0_win-x64.zip",
-      "packageSize": 24471546,
-      "sha256": "38e1902c608c3dee83c28d0faa5b8150232a5d38a659d863098fd80ef3741a82",
-      "releaseNotes": "연간 조합 매출과 출판사·브랜드 실적을 분석합니다. 신규 등록 효과와 판매 발생률을 확인하고 결과 엑셀 및 A3·A4 보고서를 저장할 수 있습니다.",
+      "packageName": "sales-analysis_0.2.1_win-x64.zip",
+      "packageSize": 24477947,
+      "sha256": "fa465939efaaf60d317f4d5e47efe804143e3012c28618faad98d3207f0fd85f",
+      "releaseNotes": "출판사별 신규 등록 효과 전체 목록을 A3·A4 가로로 인쇄하거나 PDF로 저장합니다. 전체 또는 검색·필터 결과를 선택하고 화면 정렬과 합계를 반영할 수 있습니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -149,7 +149,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-22T05:29:05.965616+00:00"
+      "publishedAt": "2026-12-22T07:35:10.258983+00:00"
     },
     {
       "id": "pdf-page-counter",
@@ -358,5 +358,5 @@
       "publishedAt": "2026-12-01T05:19:01.877179+00:00"
     }
   ],
-  "generatedAt": "2026-12-22T06:51:20.134532+00:00"
+  "generatedAt": "2026-12-22T07:35:10.258983+00:00"
 }
