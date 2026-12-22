@@ -283,16 +283,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.43",
+      "version": "2.3.45",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/863261581",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/919980745",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.43-beta.1/cp-bulk-upload_2.3.43_win-x64-5cd8162cfbd6.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.45-beta.2/cp-bulk-upload_2.3.45_beta_win-x64-8e573c695c98.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.43_win-x64-5cd8162cfbd6.zip",
-      "packageSize": 46953863,
-      "sha256": "5cd8162cfbd63be9dfffad43cf5d1f4ab9aface5fafc7aa997ef6ff1d45a38e2",
-      "releaseNotes": "작업 준비 버튼을 한 줄로 정리하고 파일목록 갱신과 파일·보류 점검을 등록 전 점검으로 통합했습니다.",
+      "packageName": "cp-bulk-upload_2.3.45_beta_win-x64.zip",
+      "packageSize": 47096308,
+      "sha256": "8e573c695c9838d50506bbbaf0d1263aa21028b80b12019c047ba41ddfb2dcac",
+      "releaseNotes": "예스24 상시대여 180일·할인율 자동 계산, 선별 확정 도서의 공식 Excel 추출, 최종변환 후 메일 미리보기·발송 및 보낸메일함 저장을 지원합니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -302,7 +302,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-11T02:01:40.314786+00:00"
+      "publishedAt": "2026-12-22T06:30:05.284084+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -356,5 +356,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-22T05:25:46.744140+00:00"
+  "generatedAt": "2026-12-22T06:30:05.284084+00:00"
 }
