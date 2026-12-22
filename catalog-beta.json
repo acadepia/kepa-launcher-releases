@@ -125,6 +125,33 @@
       "publishedAt": "2026-10-07T00:46:09.840758+00:00"
     },
     {
+      "id": "sales-analysis",
+      "name": "KEPA 매출분석",
+      "description": "CMS 정산자료로 연간 조합 매출과 출판사·브랜드별 증감을 분석합니다.",
+      "category": "매출 분석",
+      "section": "main",
+      "version": "0.2.0",
+      "entrypoint": "KEPA_SalesAnalysis.exe",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/919742236",
+      "packageMirrors": [
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/sales-analysis-v0.2.0-beta.1/sales-analysis_0.2.0_win-x64-38e1902c608c.zip"
+      ],
+      "packageName": "sales-analysis_0.2.0_win-x64.zip",
+      "packageSize": 24471546,
+      "sha256": "38e1902c608c3dee83c28d0faa5b8150232a5d38a659d863098fd80ef3741a82",
+      "releaseNotes": "연간 조합 매출과 출판사·브랜드 실적을 분석합니다. 신규 등록 효과와 판매 발생률을 확인하고 결과 엑셀 및 A3·A4 보고서를 저장할 수 있습니다.",
+      "mandatory": false,
+      "order": 100,
+      "healthCheckArgs": [
+        "--health-check"
+      ],
+      "versionArgs": [
+        "--version"
+      ],
+      "dataPolicy": "local-only",
+      "publishedAt": "2026-12-22T05:25:46.744140+00:00"
+    },
+    {
       "id": "pdf-page-counter",
       "name": "PDF 페이지 수 확인",
       "description": "폴더 또는 PDF 파일을 대량으로 읽어 페이지 수를 확인하고 결과를 엑셀로 저장합니다.",
@@ -329,5 +356,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-17T01:15:04.985683+00:00"
+  "generatedAt": "2026-12-22T05:25:46.744140+00:00"
 }
