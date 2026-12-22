@@ -282,16 +282,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.43",
+      "version": "2.3.46",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/863268937",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/920064121",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.43/cp-bulk-upload_2.3.43_win-x64-5cd8162cfbd6.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.46/cp-bulk-upload_2.3.46_stable_win-x64-0d54f058e2bf.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.43_win-x64-5cd8162cfbd6.zip",
-      "packageSize": 46953863,
-      "sha256": "5cd8162cfbd63be9dfffad43cf5d1f4ab9aface5fafc7aa997ef6ff1d45a38e2",
-      "releaseNotes": "작업 준비 버튼을 한 줄로 정리하고 파일목록 갱신과 파일·보류 점검을 등록 전 점검으로 통합했습니다. 실무 확인용 Stable. 전체 업무 감사 진행 중.",
+      "packageName": "cp-bulk-upload_2.3.46_stable_win-x64.zip",
+      "packageSize": 47100572,
+      "sha256": "0d54f058e2bf21f0e941e78224e6c52b61e0ca4a69a7da21167147f6017794fe",
+      "releaseNotes": "예스24 상시대여 등록 내역 안내 양식과 편집·복원, 실제 등록 완료 확인 후 메일 발송을 지원합니다. 실무 확인용 Stable 배포. 예스24 사이트 업로드 결과는 실무 검수 예정입니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -301,7 +301,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-11T02:03:56.980201+00:00"
+      "publishedAt": "2026-12-22T06:51:20.134532+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -358,5 +358,5 @@
       "publishedAt": "2026-12-01T05:19:01.877179+00:00"
     }
   ],
-  "generatedAt": "2026-12-22T05:29:05.965616+00:00"
+  "generatedAt": "2026-12-22T06:51:20.134532+00:00"
 }
