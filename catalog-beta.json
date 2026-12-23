@@ -283,16 +283,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.47",
+      "version": "2.3.48",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/920456759",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/925080442",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.47-beta.1/cp-bulk-upload_2.3.47_beta_win-x64-2a5753f71028.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.48-beta.1/cp-bulk-upload_2.3.48_beta_win-x64-9224d30da14a.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.47_beta_win-x64.zip",
-      "packageSize": 47135312,
-      "sha256": "2a5753f71028827d838c23d6ae111886694f0707a16906971e52bca5749d0bb5",
-      "releaseNotes": "교보문고 공식 26열 양식에 CMS 종이책ISBN을 입력하고 ISSN은 전용 열로 분리합니다. 기존 검수파일도 새 제출 양식으로 변환합니다.",
+      "packageName": "cp-bulk-upload_2.3.48_beta_win-x64.zip",
+      "packageSize": 47138408,
+      "sha256": "9224d30da14a5f028c6286f4dbf644f8778e16b5dcdb20c031d486746d114f18",
+      "releaseNotes": "등록 전 원본 인덱스 자동 갱신, 한글 파일명 매칭 및 보류 도서 차단 분리",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -302,7 +302,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-22T08:28:12.075487+00:00"
+      "publishedAt": "2026-12-23T01:42:47.870026+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -356,5 +356,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-22T08:28:12.075487+00:00"
+  "generatedAt": "2026-12-23T01:42:47.870026+00:00"
 }
