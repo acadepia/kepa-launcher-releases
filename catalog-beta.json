@@ -332,6 +332,33 @@
       "publishedAt": "2026-12-15T07:16:59.979686+00:00"
     },
     {
+      "id": "settlement-deduction-mailer",
+      "name": "정기지불 공제공문 발송",
+      "description": "공제내역 엑셀과 전체 한글 공문(HWP) 또는 PDF를 불러와 출판사별 공문을 대조하고 발송합니다.",
+      "category": "정산 업무",
+      "section": "main",
+      "version": "0.1.5",
+      "entrypoint": "KEPA_Deduction_Mailer.exe",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/956657881",
+      "packageMirrors": [
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/settlement-deduction-mailer-v0.1.5-beta.2/settlement-deduction-mailer_0.1.5_win-x64-36eb7a97d866.zip"
+      ],
+      "packageName": "settlement-deduction-mailer_0.1.5_win-x64.zip",
+      "packageSize": 33256567,
+      "sha256": "36eb7a97d866bd8de5b0642299f1e22dc16f82fb9667bb981180b11754a6a7c8",
+      "releaseNotes": "공제내역 엑셀과 작성 완료한 전체 한글 공문(HWP) 또는 PDF를 업무 홈에서 선택하거나 함께 끌어놓으세요. 출판사별 공문 페이지와 금액을 대조한 뒤 첨부를 검수할 수 있습니다.",
+      "mandatory": false,
+      "order": 100,
+      "healthCheckArgs": [
+        "--health-check"
+      ],
+      "versionArgs": [
+        "--version"
+      ],
+      "dataPolicy": "local-only",
+      "publishedAt": "2026-12-28T06:25:43.900086+00:00"
+    },
+    {
       "id": "association-receipts",
       "name": "협회 연회비·특별회비 영수증",
       "description": "2026년 회비 납부자료 기반 A4 PDF 영수증 미리보기·수정·이중저장·발급관리",
@@ -356,5 +383,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-23T01:42:47.870026+00:00"
+  "generatedAt": "2026-12-28T06:25:43.900086+00:00"
 }
