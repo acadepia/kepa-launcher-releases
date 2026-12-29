@@ -282,16 +282,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.46",
+      "version": "2.3.49",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/920064121",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/963089816",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.46/cp-bulk-upload_2.3.46_stable_win-x64-0d54f058e2bf.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.49/cp-bulk-upload_2.3.49_stable_win-x64-1ee393708cbf.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.46_stable_win-x64.zip",
-      "packageSize": 47100572,
-      "sha256": "0d54f058e2bf21f0e941e78224e6c52b61e0ca4a69a7da21167147f6017794fe",
-      "releaseNotes": "예스24 상시대여 등록 내역 안내 양식과 편집·복원, 실제 등록 완료 확인 후 메일 발송을 지원합니다. 실무 확인용 Stable 배포. 예스24 사이트 업로드 결과는 실무 검수 예정입니다.",
+      "packageName": "cp-bulk-upload_2.3.49_stable_win-x64.zip",
+      "packageSize": 47072289,
+      "sha256": "1ee393708cbf465d5079ae38164d2fb5e024798f2b2627a010e7f844b4c5a731",
+      "releaseNotes": "예스24 대여기간을 90일로 적용합니다. 등록 후 CMS 상품목록과 등록용 Excel을 대조하여 eBookCode가 포함된 목록을 담당자에게 안내할 수 있습니다. 주의: 최초 재료 상태로 복구를 실행하면 해당 최종 폴더와 직접 추가한 파일도 삭제될 수 있습니다. 필요한 자료는 먼저 최종 폴더 밖에 복사하세요.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -301,7 +301,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-22T06:51:20.134532+00:00"
+      "publishedAt": "2026-12-29T05:42:51.500282+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -358,5 +358,5 @@
       "publishedAt": "2026-12-01T05:19:01.877179+00:00"
     }
   ],
-  "generatedAt": "2026-12-29T04:05:17.183676+00:00"
+  "generatedAt": "2026-12-29T05:42:51.500797+00:00"
 }
