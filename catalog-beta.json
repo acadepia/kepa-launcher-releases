@@ -283,16 +283,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.48",
+      "version": "2.3.49",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/925080442",
+      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/963040090",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.48-beta.1/cp-bulk-upload_2.3.48_beta_win-x64-9224d30da14a.zip"
+        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.49-beta.1/cp-bulk-upload_2.3.49_beta_win-x64-1ee393708cbf.zip"
       ],
-      "packageName": "cp-bulk-upload_2.3.48_beta_win-x64.zip",
-      "packageSize": 47138408,
-      "sha256": "9224d30da14a5f028c6286f4dbf644f8778e16b5dcdb20c031d486746d114f18",
-      "releaseNotes": "등록 전 원본 인덱스 자동 갱신, 한글 파일명 매칭 및 보류 도서 차단 분리",
+      "packageName": "cp-bulk-upload_2.3.49_beta_win-x64.zip",
+      "packageSize": 47072289,
+      "sha256": "1ee393708cbf465d5079ae38164d2fb5e024798f2b2627a010e7f844b4c5a731",
+      "releaseNotes": "예스24 대여기간을 90일로 적용합니다. 등록 후 CMS 상품목록과 등록용 Excel을 대조하여 eBookCode가 포함된 목록을 담당자에게 안내할 수 있습니다.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -302,7 +302,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-23T01:42:47.870026+00:00"
+      "publishedAt": "2026-12-29T05:30:44.094960+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -383,5 +383,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-28T07:43:55.711780+00:00"
+  "generatedAt": "2026-12-29T05:30:44.094960+00:00"
 }
