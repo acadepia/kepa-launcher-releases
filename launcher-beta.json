@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "entryPoint": "KepaLauncher.exe",
   "updaterEntryPoint": "KepaLauncher.Updater.exe",
-  "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/863119390",
+  "packageUrl": "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-f7339d2589bbc365d16d/kepa-launcher_1.2.5_beta_win-x64-373667824518.zip",
   "packageMirrors": [
-    "https://github.com/acadepia/kepa-launcher-releases/releases/download/kepa-launcher-v1.2.4-beta.1/kepa-launcher_1.2.4_beta_win-x64-a06c00230a44.zip"
+    "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/968349996"
   ],
-  "packageName": "kepa-launcher_1.2.4_beta_win-x64-a06c00230a44.zip",
-  "packageSize": 142857370,
-  "sha256": "a06c00230a44abb384408bbe0bee9e3a7363cfb1e95efc67c4fa5cefd2a3c0ee",
-  "releaseNotes": "최초 관리자 등록 권한을 입력 전에 안내합니다. 계정 비밀번호를 4자부터 설정하고, 아이디 저장과 자동 로그인을 선택할 수 있습니다.",
+  "packageName": "kepa-launcher_1.2.5_beta_win-x64.zip",
+  "packageSize": 142871386,
+  "sha256": "373667824518df17c6c6d4393b74f64814d1ad93241995c13b1eae2cc91523c5",
+  "releaseNotes": "KEPA 통합런처 1.2.5 Beta 1\n- 이메일 통합인증: Daum 발신 계정, 앱 비밀번호, DPAPI 보안 저장, SMTP/IMAP 인증 테스트, 프로그램 공통 참조 규격.\n- 기존 Google 인증, 설치 및 업데이트, 업무별 이메일 기능 유지.\n- 기존 프로그램의 인증 참조 연동 및 실무 검수는 A 후속 작업. Stable 1.2.4 유지.",
   "mandatory": false,
-  "publishedAt": "2026-12-11T01:11:14.124676+00:00"
+  "publishedAt": "2026-12-30T00:19:25.171530+00:00"
 }
