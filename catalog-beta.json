@@ -283,16 +283,16 @@
       "description": "CMS 재료와 원본 폴더를 선택해 유통사별 검수 Excel과 업로드 파일을 생성합니다.",
       "category": "유통사 등록",
       "section": "main",
-      "version": "2.3.49",
+      "version": "2.3.50",
       "entrypoint": "cp_bulk_upload.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/963040090",
+      "packageUrl": "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-7e976e008c09a54595ad/cp-bulk-upload_2.3.50_beta_win-x64-ec78043d9a75.zip",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/cp-bulk-upload-v2.3.49-beta.1/cp-bulk-upload_2.3.49_beta_win-x64-1ee393708cbf.zip"
+        "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/976166632"
       ],
-      "packageName": "cp-bulk-upload_2.3.49_beta_win-x64.zip",
-      "packageSize": 47072289,
-      "sha256": "1ee393708cbf465d5079ae38164d2fb5e024798f2b2627a010e7f844b4c5a731",
-      "releaseNotes": "예스24 대여기간을 90일로 적용합니다. 등록 후 CMS 상품목록과 등록용 Excel을 대조하여 eBookCode가 포함된 목록을 담당자에게 안내할 수 있습니다.",
+      "packageName": "cp-bulk-upload_2.3.50_beta_win-x64.zip",
+      "packageSize": 47073259,
+      "sha256": "ec78043d9a75985965b2bd3df0d7b98c4758b1595fc0e4847163cf0cc3f8d852",
+      "releaseNotes": "KEPA Launcher 1.2.5 이상 이메일 통합인증 지원. 기존 업무별 메일링/템플릿/수신자·이력 및 전송 처리 유지. 기존 Stable 보존.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -302,7 +302,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-29T05:30:44.094960+00:00"
+      "publishedAt": "2026-12-31T05:30:59.498691+00:00"
     },
     {
       "id": "vendor-maintenance",
@@ -383,5 +383,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-31T05:22:36.838263+00:00"
+  "generatedAt": "2026-12-31T05:30:59.498691+00:00"
 }
