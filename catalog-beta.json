@@ -310,16 +310,16 @@
       "description": "밀리 판매중지 ISBN · 대량 시트 반영 및 복구 · Daum 보낸메일함",
       "category": "유통사 등록",
       "section": "main",
-      "version": "0.1.27",
+      "version": "0.1.28",
       "entrypoint": "vendor_maintenance.exe",
-      "packageUrl": "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/883841666",
+      "packageUrl": "https://github.com/acadepia/kepa-launcher-releases/releases/download/untagged-63c62b2b1840bbc61dc3/vendor-maintenance_0.1.28_beta_win-x64-6c67efe2ab44.zip",
       "packageMirrors": [
-        "https://github.com/acadepia/kepa-launcher-releases/releases/download/vendor-maintenance-v0.1.27-beta.1/vendor-maintenance_0.1.27_beta1_win-x64-17b8de05a70b.zip"
+        "https://api.github.com/repos/acadepia/kepa-launcher-releases/releases/assets/976136378"
       ],
-      "packageName": "vendor-maintenance_0.1.27_beta1_win-x64-17b8de05a70b.zip",
-      "packageSize": 39154216,
-      "sha256": "17b8de05a70b9ac8f6b4fc7fabfc483324978b799a5fc66142680d3db9448bb2",
-      "releaseNotes": "출판사 수정요청에서 제목이 같은 비고 열을 구분합니다. 발송 전 필수 열과 대상 행을 검사하고, 원인·결과·해결법과 미완료 작업 재개 방법을 안내합니다.",
+      "packageName": "vendor-maintenance_0.1.28_beta_win-x64.zip",
+      "packageSize": 39154667,
+      "sha256": "6c67efe2ab44d66549dbb6e1120e836663529f927535ca9a0e8c6568478373dd",
+      "releaseNotes": "KEPA Launcher 1.2.5 이상 이메일 통합인증 지원. 기존 업무별 메일링/템플릿/수신자·이력 및 전송 처리 유지. 기존 Stable 보존.",
       "mandatory": false,
       "order": 100,
       "healthCheckArgs": [
@@ -329,7 +329,7 @@
         "--version"
       ],
       "dataPolicy": "local-only",
-      "publishedAt": "2026-12-15T07:16:59.979686+00:00"
+      "publishedAt": "2026-12-31T05:22:36.838263+00:00"
     },
     {
       "id": "settlement-deduction-mailer",
@@ -383,5 +383,5 @@
       "publishedAt": "2026-11-09T08:12:55.702770+00:00"
     }
   ],
-  "generatedAt": "2026-12-31T04:59:33.498879+00:00"
+  "generatedAt": "2026-12-31T05:22:36.838263+00:00"
 }
